@@ -1,7 +1,7 @@
 ########################################################
 # Task A10_T1
-# Developer First_name Last_name
-# Date YYYY-MM-DD
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-11-26
 ########################################################
 
 import numpy as np
