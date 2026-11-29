@@ -1,3 +1,9 @@
+########################################################
+# Task A10_T3
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-11-29
+########################################################
+
 import sys
 
 def readValues(PFilename: str, values: list[int]) -> None:
