@@ -1,3 +1,9 @@
+########################################################
+# Task A8_T4
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-11-20
+########################################################
+
 import A8_T4_lib as lib
 import template as temp
 from datetime import datetime

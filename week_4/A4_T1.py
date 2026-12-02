@@ -1,3 +1,9 @@
+########################################################
+# Task A4_T1
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-27
+########################################################
+
 print("Program starting.\n")
 
 start = int(input("Insert starting value: "))

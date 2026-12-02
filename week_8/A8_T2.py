@@ -1,3 +1,9 @@
+########################################################
+# Task A8_T2
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-11-18
+########################################################
+
 import A8_T2_lib as lib
 
 def showOptions() -> None:

@@ -1,3 +1,9 @@
+########################################################
+# Task A5_T3
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-28
+########################################################
+
 def ask_name():
     PName = input("Insert name: ")
     return PName

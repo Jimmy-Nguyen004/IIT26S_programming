@@ -1,3 +1,9 @@
+########################################################
+# Task A3_T2
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-26
+########################################################
+
 print("Program starting.")
 print("String comparisons")
 

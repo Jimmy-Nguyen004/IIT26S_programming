@@ -1,3 +1,9 @@
+########################################################
+# Task A1_T5
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-11
+########################################################
+
 print("Calculate the area of a wall.")
 
 value1 = input("Enter the width in meters: ")

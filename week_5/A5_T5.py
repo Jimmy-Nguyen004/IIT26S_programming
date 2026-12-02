@@ -1,3 +1,9 @@
+########################################################
+# Task A5_T5
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-28
+########################################################
+
 def show_options():
     print("Options:")
     print("1 - Insert word")

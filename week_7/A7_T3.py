@@ -1,3 +1,9 @@
+########################################################
+# Task A7_T3
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-11-13
+########################################################
+
 WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturnday", "Sunday",)
 
 def read_file(PFilename: str, PRows: list[str]) -> None:

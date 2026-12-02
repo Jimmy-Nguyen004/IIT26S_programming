@@ -1,3 +1,9 @@
+########################################################
+# Task A6_T2
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-30
+########################################################
+
 def write_file(first_name: str, last_name: str, filename: str):
     with open(f"week_6/{filename}", "w", encoding="utf-8") as file:
         file.write(first_name + "\n")

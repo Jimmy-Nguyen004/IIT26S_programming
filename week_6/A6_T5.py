@@ -1,3 +1,9 @@
+########################################################
+# Task A6_T5
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-10-05
+########################################################
+
 SEPARATOR = ","
 #read values function
 def read_values(filename: str) -> str:

@@ -1,3 +1,9 @@
+########################################################
+# Task A4_T6
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-27
+########################################################
+
 print("Program starting.")
 
 number = int(input("Insert a positive integer: "))

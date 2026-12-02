@@ -1,3 +1,9 @@
+########################################################
+# Task A6_T6
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-10-19
+########################################################
+
 lower = 'abcdefghijklmnopqrstuvwxyz'
 upper = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
 

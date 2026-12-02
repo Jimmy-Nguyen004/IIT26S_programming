@@ -1,3 +1,9 @@
+########################################################
+# Task A6_T4
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-30
+########################################################
+
 def read_names(filename: str)-> str:
     print(f'Reading names from "{filename}".')
     names= ""

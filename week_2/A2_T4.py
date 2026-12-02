@@ -1,3 +1,9 @@
+########################################################
+# Task A2_T4
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-19
+########################################################
+
 print("Program starting.")
 
 print("Estimate how many minutes you spent on programming...")
