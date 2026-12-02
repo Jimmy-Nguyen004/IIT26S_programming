@@ -1,3 +1,9 @@
+########################################################
+# Task A2_T2
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-19
+########################################################
+
 print("Program starting.")
 
 brand = input("Insert car brand: ")

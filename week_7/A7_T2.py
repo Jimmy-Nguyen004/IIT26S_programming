@@ -1,3 +1,9 @@
+########################################################
+# Task A7_T2
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-10-25
+########################################################
+
 # parse the input
 def parse_input(string):
     numbers = []

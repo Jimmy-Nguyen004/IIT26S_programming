@@ -1,3 +1,9 @@
+########################################################
+# Task A8_T6
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-11-21
+########################################################
+
 import A8_T6_lib as lib
 import template as temp
 from svgwrite import Drawing

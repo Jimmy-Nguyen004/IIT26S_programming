@@ -1,3 +1,9 @@
+########################################################
+# Task A3_T7
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-26
+########################################################
+
 print("Program starting.")
 print("Testing decision structures.")
 value = int(input("Insert an integer: "))

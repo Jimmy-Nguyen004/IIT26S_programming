@@ -1,3 +1,9 @@
+########################################################
+# Task A5_T4
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-28
+########################################################
+
 def ask_dimensions(PPrompt: str) ->float:
    feed = float(input(f"Insert {PPrompt}: "))
    return feed

@@ -1,3 +1,9 @@
+########################################################
+# Task A6_T3
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-30
+########################################################
+
 def read_file(filename: str)-> str:
     print(f"Reading file '{filename}' content.")
     content = ""

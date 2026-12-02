@@ -1,3 +1,9 @@
+########################################################
+# Task A3_T6
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-26
+########################################################
+
 print("Program starting.")
 print("Welcome to the unit converter program!")
 print("Follow the menu instructions below.")

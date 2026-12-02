@@ -1,3 +1,9 @@
+########################################################
+# Task A1_T6
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-09-14
+########################################################
+
 feed = input("Insert an integer: ")
 
 value = int(feed)

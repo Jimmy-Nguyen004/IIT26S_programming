@@ -1,3 +1,9 @@
+########################################################
+# Task A8_T5
+# Developer: Nguyen Cat Duc Khiem
+# Date: 2026-11-21
+########################################################
+
 import template as temp
 import A8_T5_lib as lib
 
