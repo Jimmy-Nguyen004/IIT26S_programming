@@ -159,3 +159,18 @@
 | **A9_T7** | [`A9_T7.py`](week_9/A9_T7.py) | [D1](week_9/A9_T7_D1.txt) · [D2](week_9/A9_T7_D2.txt) · [D3](week_9/A9_T7_D3.txt) · [F1](week_9/A9_T7_F1.txt) |
 
 <p align="right"><a href="#-contents">⬆ back to top</a></p>
+
+<a id="week-10"></a>
+## Week 10
+
+| Task | Code | Additional files |
+|:---:|---|---|
+| **A10_T1** | [`A10_T1.py`](week_10/A10_T1.py) | — |
+| **A10_T2** | [`A10_T2.py`](week_10/A10_T2.py) | — |
+| **A10_T3** | [`A10_T3.py`](week_10/A10_T3.py) | — |
+| **A10_T4** | [`A10_T4.py`](week_10/A10_T4.py) | — |
+| **A10_T5** | [`A10_T5.py`](week_10/A10_T5.py) | — |
+| **A10_T6** | [`A10_T6.py`](week_10/A10_T6.py) | — |
+| **A10_T7** | [`A10_T7.py`](week_10/A10_T7.py) | — |
+
+<p align="right"><a href="#-contents">⬆ back to top</a></p>
