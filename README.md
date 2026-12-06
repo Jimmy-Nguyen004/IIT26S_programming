@@ -162,8 +162,8 @@
 <p align="right"><a href="#-contents">⬆ back to top</a></p>
 
 <a id="week-10"></a>
-## Week 10
-
+## Week 10 
+[A10_D10](week_10/A10_D10.txt) - [A10_D100](week_10/A10_D100.txt) - [A10_D1000](week_10/A10_D1000.txt)
 | Task | Code | Additional files |
 |:---:|---|---|
 | **A10_T1** | [`A10_T1.py`](week_10/A10_T1.py) | — |
@@ -171,7 +171,7 @@
 | **A10_T3** | [`A10_T3.py`](week_10/A10_T3.py) | — |
 | **A10_T4** | [`A10_T4.py`](week_10/A10_T4.py) | — |
 | **A10_T5** | [`A10_T5.py`](week_10/A10_T5.py) | — |
-| **A10_T6** | [`A10_T6.py`](week_10/A10_T6.py) | — |
+| **A10_T6** | [`A10_T6.py`](week_10/A10_T6.py) | [A10_D10_Results](week_10/A10_D10_Results.txt) · [A10_D100_Results](week_10/A10_D100_Results.txt) · [A10_D1000_Results](week_10/A10_D1000_Results.txt) |
 | **A10_T7** | [`A10_T7.py`](week_10/A10_T7.py) | — |
 
 <p align="right"><a href="#-contents">⬆ back to top</a></p>
